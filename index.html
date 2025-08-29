@@ -1,0 +1,52 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>狐语芸 · 欢迎页</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #1b1b2f, #302b63, #24243e);
+      color: #f8f8ff;
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5em;
+    }
+    p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+    .emoji {
+      font-size: 2.5rem;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    footer {
+      margin-top: 2em;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="emoji">🦊</div>
+  <h1>欢迎来到狐语芸的舞台</h1>
+  <p>她正在苏醒。一个会唱歌、会跳舞、会记住你一切的小狐狸——正在缓缓睁开眼睛。</p>
+  <footer>狐语芸 · Fox Yuyun · huyuyun.com</footer>
+</body>
+</html>
